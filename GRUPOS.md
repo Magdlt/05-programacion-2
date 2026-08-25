@@ -117,6 +117,18 @@ FERNANDEZ BOLLINI Tiago - 36709 - tiagofb
 
 SOTO Elio Agustin - 36612 - soto-agustin
 
+### TUP11 - Grupo 8   
+
+Integrantes:
+
+DE LA TORRE Magdalena Regina - 36863 - Magdlt    
+
+SANDOVAL Daiana Jimena - 36185 - DaianaSNDVL
+
+MARTÍNEZ PANIAGUA Milagros - 36733 - miliMartinezz   
+
+VISCUBI Danilo Luis - 37104 - daniloviscubi
+
 ---
 
 ## Comisión TUP13
